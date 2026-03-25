@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@utility container-card {
+    @apply container max-w-6xl mx-auto rounded-xl p-5 bg-white border-2 border-gray-300;
+}
+
+@utility container-card-title {
+    @apply font-bold text-xl mb-2;
+}
+
+@utility container-card-sub-title {
+    @apply font-medium text-gray-500;
+}
+
+@utility button {
+    @apply py-3 px-5 rounded-xl font-semibold cursor-pointer;
+}
+
+@utility primary-button {
+    @apply text-white bg-blue-600;
+
+}
+
+@utility secondary-button {
+    @apply text-white bg-gray-700;
+}
+
+@utility outline-button {
+    @apply text-blue-600 border-2 border-blue-600 bg-white;
+}
+
+@utility disabled-button {
+    @apply text-gray-500 bg-slate-300 disabled:opacity-50 disabled:cursor-not-allowed cursor-default;
+}
+
+@utility badge {
+    @apply font-semibold py-1 px-4 rounded-full border-none inline;
+}
+
+@utility success {
+    @apply bg-green-50 text-green-700 border-2 border-green-200;
+}
+
+@utility warning {
+    @apply bg-yellow-50 text-yellow-700 border-2 border-yellow-200;
+}
+
+@utility error {
+    @apply bg-red-50 text-red-700 border-2 border-red-200;
+}
+
+@utility info {
+    @apply bg-blue-50 text-blue-700 border-2 border-blue-200;
+}
+
+@utility neutral {
+    @apply bg-gray-50 text-gray-700 border-2 border-gray-200;
+}
+
+@utility alert {
+    @apply px-4 py-6 space-y-2 rounded-xl;
+}
+
+@utility success-alert-title {
+    @apply font-bold text-lg text-green-800;
+}
+
+@utility warning-alert-title {
+    @apply font-bold text-lg text-yellow-800;
+}
+
+@utility error-alert-title {
+    @apply font-bold text-lg text-red-800;
+}
+
+@utility form-label {
+    @apply font-semibold text-gray-700 block;
+}
+
+@utility form-input {
+    @apply border-2 border-gray-300 rounded-xl p-3 w-full;
+}
+
+@utility card {
+    @apply p-4 border-2  border-gray-200 bg-gray-50 rounded-xl space-y-4;
+}
